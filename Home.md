@@ -12,7 +12,7 @@ SummingVisitor is recursively sums the size of items
   
 The result printout of the main function is: 
 
-Composite filesystem : 
+`Composite filesystem : 
 root
 ---- dir1
 ---- ---- dir2
@@ -22,4 +22,4 @@ root
 ---- rf2
 
 CountV: dirCount: 3 fileCount: 4
-SummiV: allFileSize: 12
+SummiV: allFileSize: 12`
